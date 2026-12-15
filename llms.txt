@@ -1,0 +1,22 @@
+# Independent Landlord Rent & Late-Notice Ledger
+
+> 100% local-first rent ledger, automatic late-fee accrual, IRS Schedule E expense CSV export, standard tenant notice PDFs, move-in/out photo log, and one-click court/eviction packet PDF generator.
+
+Publisher: Firmbinder LLC (https://firmbinder.com) | Support: support@firmbinder.com
+Architecture: 100% local-first on-device storage (zero cloud uploads).
+
+## Core Pages
+- Home: https://landlord.firmbinder.com/
+- Interactive Local Workspace: https://landlord.firmbinder.com/app/
+- Pricing: https://landlord.firmbinder.com/pricing/
+- Privacy Policy: https://landlord.firmbinder.com/privacy/
+- Terms of Service: https://landlord.firmbinder.com/terms/
+- Support: https://landlord.firmbinder.com/support/
+
+## Guides
+- https://landlord.firmbinder.com/guides/diy-landlord-rent-ledger-template-for-eviction-court/
+- https://landlord.firmbinder.com/guides/how-to-calculate-prorated-rent-and-late-fees/
+- https://landlord.firmbinder.com/guides/schedule-e-rental-property-expense-categories-csv/
+- https://landlord.firmbinder.com/guides/pay-or-quit-and-late-rent-notice-documentation/
+- https://landlord.firmbinder.com/guides/security-deposit-itemization-letter-move-out-photos/
+- https://landlord.firmbinder.com/guides/local-offline-landlord-spreadsheet-alternative/
